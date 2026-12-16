@@ -50,7 +50,7 @@ public class PlayerContainer : MonoBehaviour
         pc.transform.position = transform.position;
         pc.phys.solidCol.enabled = false;
         pc.phys.triggerCol.enabled = false;
-        pc.phys.rb.velocity = Vector2.zero;
+        pc.phys.rb.linearVelocity = Vector2.zero;
 
         pc.enabled = false;
 

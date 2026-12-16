@@ -70,7 +70,7 @@ public class InkBehavior : ItemBehavior
         float moveForce = charge; //launch force of ink cloud
         float directionMod = Random.Range(-directionRandomness, directionRandomness);
 
-        Vector2 direction = -pc.phys.rb.velocity.normalized + Vector2.Perpendicular(-pc.phys.rb.velocity.normalized).normalized * directionMod; //ink launch direction
+        Vector2 direction = -pc.phys.rb.linearVelocity.normalized + Vector2.Perpendicular(-pc.phys.rb.linearVelocity.normalized).normalized * directionMod; //ink launch direction
 
         float sizeVal = Random.Range((maxSize * sizeCurve.Evaluate(charge / pc.stats.maxChargeTime)) - sizeRandomness, (maxSize * sizeCurve.Evaluate(charge / pc.stats.maxChargeTime)) + sizeRandomness);
         Vector3 size = new Vector3(sizeVal, sizeVal, 1); //size of ink cloud
