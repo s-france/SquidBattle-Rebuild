@@ -1,4 +1,5 @@
 {
+    "version": 1,
     "name": "PlayerInputActions",
     "maps": [
         {
@@ -9,7 +10,7 @@
                     "name": "A/Confirm",
                     "type": "Button",
                     "id": "7d596d8e-503b-47f4-ae34-80a528578720",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
